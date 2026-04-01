@@ -1,10 +1,10 @@
 Welcome to the Game-Assets wiki!
 ## Overview
 
-
+I'm making a treasure box to my assignment. It is based on the theme of underwater fanstasy syle.It's like a treasure box that have treasure on it and secured by a pctupuss's tentacles. I have 2-3 weeks to do this task but not including the holidays. I'm gonna use texturing, modeling and rigging to make my model. I want to make my treasure box fantasy theme not like dark and horror style. 
 
 ## End Users
-The ned users for my game assets treasure chest, are players of underwater fantasy adventure game, mainly 10-16. I mainly focus this on players enjoy colorful, sylished worlds filled with magical sea creature like proptecting the chest, which I think make it  supper intresting and will make them to get or open the chest. Game devices can be PC or console, which I think these devices most young players already use, and they are great for running bright and stylish adventure games. They make it easy for players to enjoy the colorful underwater world and all details in my tentacle treasure chest. 
+The ned users for my game assets treasure chest, are players of underwater fantasy adventure game, mainly 10-16. I mainly focus this on players enjoy colorful, sylished worlds filled with magical sea creature like proptecting the chest, which I think make it  supper intresting and will make them to get or open the chest. Game devices can be PC or console, which I think these devices most young players already use, and they are great for running bright and stylish adventure games. They make it easy for players to enjoy the colorful underwater world and all details in my tentacle treasure chest. So my theme is underworld fantasy and end users are young players so I think they will like colourful environments, like sparking but with underwater theme and like coral and fishes. I'm gonna add a octupus tentacles because I think they will like octupus because it's part of underwater theme. 
 
 ## Requirements
 My treasture chest,must have a lid that can open and close so plaers can see the treasure inside. Because by end users are the ones who enjoy magical sea creatures, the chest must have stylished tentacles to make it look alive and mystirious. And I also think that, my chest should match the bright colourful underwater fantasy style, which end users can think like, oh yah think is a prt of underworld theme so this should be the chest. And mainly the chest must hae a lock on the front to show that  it is gurding treasure and it should be easy to open and close to end users so players can interact with it during gameplay. 
@@ -26,7 +26,7 @@ My treasture chest,must have a lid that can open and close so plaers can see the
 ## Implications
 
 ### Aesthetics
->Aesthetics is. about how the chest looks and wheather it fits the style of the game..and is important in my project because my game has a bright, underwater fantasy theme.  I gonna choose bright,styled colors like sea green,coral pink, and goft purple because they match the underwater fantasy theme of the game. These colors make the chest look magical, which I think loook for my end users who enjoy colorful colors. I will not add dark colors like black so the chest fits my theme. 
+>Aesthetics is. about how the chest looks and wheather it fits the style of the game..and is important in my project because my game has a bright, underwater fantasy theme.  I gonna choose bright,styled colors like sea green,coral pink, and soft purple because they match the underwater fantasy theme of the game. These colors make the chest look magical, which I think loook for my end users who enjoy colorful colors. I will not add dark colors like black so the chest fits my theme. 
 
 >I will address this by... choosing bright, underwater themed colors like sea green, coral pink, and soft purple to match the style of the game I hinking about. I will keep the shapes smooth and stylished so the chest will look magical as I said  will be easy for my end users to use. 
 
