@@ -1,0 +1,48 @@
+Welcome to the Game-Assets wiki!
+## Overview
+
+
+
+## End Users
+The ned users for my game assets treasure chest, are players of underwater fantasy adventure game, mainly 10-16. I mainly focus this on players enjoy colorful, sylished worlds filled with magical sea creature like proptecting the chest, which I think make it  supper intresting and will make them to get or open the chest. Game devices can be PC or console, which I think these devices most young players already use, and they are great for running bright and stylish adventure games. They make it easy for players to enjoy the colorful underwater world and all details in my tentacle treasure chest. 
+
+## Requirements
+My treasture chest,must have a lid that can open and close so plaers can see the treasure inside. Because by end users are the ones who enjoy magical sea creatures, the chest must have stylished tentacles to make it look alive and mystirious. And I also think that, my chest should match the bright colourful underwater fantasy style, which end users can think like, oh yah think is a prt of underworld theme so this should be the chest. And mainly the chest must hae a lock on the front to show that  it is gurding treasure and it should be easy to open and close to end users so players can interact with it during gameplay. 
+
+- Navigation Bar
+    - Link to Homepage
+    - Spec2
+    - Spec3
+- Req2
+    - Spec1
+    - Spec2
+    - Spec3
+- Req3
+    - Spec1
+    - Spec2
+    - Spec3
+
+
+## Implications
+
+### Aesthetics
+>Aesthetics is. about how the chest looks and wheather it fits the style of the game..and is important in my project because my game has a bright, underwater fantasy theme.  I gonna choose bright,styled colors like sea green,coral pink, and goft purple because they match the underwater fantasy theme of the game. These colors make the chest look magical, which I think loook for my end users who enjoy colorful colors. I will not add dark colors like black so the chest fits my theme. 
+
+>I will address this by... choosing bright, underwater themed colors like sea green, coral pink, and soft purple to match the style of the game I hinking about. I will keep the shapes smooth and stylished so the chest will look magical as I said  will be easy for my end users to use. 
+
+### Functionality
+>Functionality is. about how well the chest works in the game and wheather ayers can use it properly and easily or not..and is important in my project because… players need to open and close the chest to see the treasure. My end users are young players so, my chest must work smoothly and not cause confusion when opening or closing. 
+
+>I will address this by...making sure the lid opens and close properly so players can claerly see when the chest is being used. I will also position the octoper's tentacles so they don't block the lid or get in the way of the opening movement. 
+***
+
+### Usability
+>Usability is.about how easily players an understand what the chest is and how to interact with it and is important in my project because… my end users are young players, so the chest needs to be clear,simple and instantly recognasable style. And if the chest is too comlicated, players might not realsie it's a treasure chest or might not know how to use it. 
+
+>I will address this by... keeping the chest shape with wooden planks and metal edges so end users can recognise it. I will make the tentacles look styled and friendly rather than look scary, so end users don't get confusing. I will also make sure the opening thing and lock is clear and easy to see, so end users understand exactly when the chest is being used.  
+
+### Intellectual Property
+>Usability is...and is important in my project because…
+
+>I will address this by...
+ a 
