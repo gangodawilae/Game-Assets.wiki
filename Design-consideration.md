@@ -6,6 +6,11 @@ I'm making a treasure box to my assignment. It is based on the theme of underwat
 ## End Users
 The end users for my game assets treasure chest, are players of underwater fantasy adventure game, mainly 10-16. I mainly focus this on players who enjoy colorful, sylished worlds filled with magical sea creature who are like proptecting the chest, which I think make it  supper intresting and will make them to wonder to open the chest. Game devices can be PC or console, which I think these devices most young players already use, and they are great for running bright and stylish adventure games. They make it easy for players to enjoy the colorful underwater world and all details in my treasure chest. So my theme is underworld fantasy and end users are young players so I think they will like colourful environments, like sparking, sea animals but with underwater theme and like coral and fishes. I'm gonna add a octupus tentacles because I think they will like octupus because it's part of underwater theme and make the chest super intresting rather than just a normal reasure chest. 
 
+
+<img width="246" height="205" alt="download" src="https://github.com/user-attachments/assets/727f4ea7-0f97-4b30-bf66-10dfc7d6d8ac" />
+
+
+
 ## Requirements
 My treasture chest,must have a lid that can open and close so players can see the treasure inside. Because my end users are the ones who enjoy magical sea creatures, the chest must have colorful and especially beautiful octupus to make it look alive and fantasy like theme. And I also think that, my chest should match the bright colourful underwater fantasy style, which end users can think like, oh yah this is a part of underworld theme so this should be the chest. And mainly the chest must have a lock on the front to show that  it is a protected and valubale treasure chest and it should be easy to open and close to end users so players can interact with it during gameplay. I'm gonna add a bit of coral attached to the lid of the box so it's like show the theme of underworld by coral. I'm also thinking to add a a big sea shell. But that shell should be like the open that has a pearl inside, but instead of a pearl I ant to pu mytreasure chet insude of that, and that sea shell is opened. But I don't know, I will have time, but I want to try it also.   
 
