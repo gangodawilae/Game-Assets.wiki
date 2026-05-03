@@ -46,7 +46,7 @@ I want everything to look bright, playful, and magical to match my underwater fa
 
 
 ### Intellectual Property
->Usability is about making sure the ideas and designs and anmations I create are my own and not copied from someoen elese. This is important in my prjet because I am desighning a unique treasure chest with a friendly octupus on top, and I want the whole model, colors, shapes, and annimation to be original. My end users are young players..and is important in my project because…
+>Usability is about making sure the ideas and designs and anmations I create are my own and not copied from someoen elese. This is important in my prjet because I am desighning a unique treasure chest with a friendly octupus on top, and I want the whole model, colors, shapes, and annimation to be original. My end users are young players, so I need to make sure everyhing I create is safe to use,easy to use but fully belong to me and doesn't break any copyright rules. 
 
->I will address this by...
- a 
+>I will address this by creating my own original desighns for the treasure chest, the octupus, shell and other decorations. I will make the octupus eye blink and open and close using my own annimation, and I will rig the treasure chest so the lid opens and closes smoothly in a way that designed myself. I will also make sure the colors, shapes, gems, crystals, shell, other details and the friendly style octopus are all created by me and not taken for any existing characters or games. By doing this, I make sure my project is unique, creative, and fully my own work. 
+ 
