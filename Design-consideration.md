@@ -42,11 +42,11 @@ I want everything to look bright, playful, and magical to match my underwater fa
 ### Usability
 >Usability is about how easily players an understand what the chest is and how to interact with it and is important in my project because my end users are young players, so the chest needs to be clear, simple and instantly recognisable style. And if the chest is too complicated, players might not realse it's a treasure chest or might not know how to use it. I'm gonna add the key is like holding by the octupus tentacles and I'm gonna make that key a bigger and longer like users can see it, properly and can know like oh ah this is the key that they need to use to open the box. 
 
->I will address this by making sure every partof my treasure chest is clear and easy for young players to understand. I will keep the mainchest shape with wodden texture and bright yellow edges so players can easily recognise it as a treasure chest. Even though I have a purle octupus sitting on the top of my chest, I will make the octupus loook friendly and cute, not scary 
+>I will address this by making sure every partof my treasure chest is clear and easy for young players to understand. I will keep the mainchest shape with wodden texture and bright yellow edges so players can easily recognise it as a treasure chest. Even though I have a purle octupus sitting on the top of my chest, I will make the octopus loook friendly and cute, not scary so players don't get confused about what the object is. I will also position the octopus carefuly so it don't block the lid or cover the lock area, making the opening and closing movement easy to see. I will also make the sea shellbigger, so the players don't get confused. 
 
 
 ### Intellectual Property
->Usability is about how ..and is important in my project because…
+>Usability is about making sure the ideas and designs and anmations I create are my own and not copied from someoen elese. This is important in my prjet because I am desighning a unique treasure chest with a friendly octupus on top, and I want the whole model, colors, shapes, and annimation to be original. My end users are young players..and is important in my project because…
 
 >I will address this by...
  a 
